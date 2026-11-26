@@ -1,6 +1,6 @@
 ## Omar Al Attar
 
-Founder and deep-tech builder in the UAE. I take ideas from energy, engineering and AI and turn them into products and companies people can use.
+Founder and deep-tech builder. I take ideas from energy, engineering and AI and turn them into products and companies people can use.
 
 **What I've built**
 
