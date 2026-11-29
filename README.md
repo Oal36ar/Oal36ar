@@ -4,7 +4,7 @@ Founder and deep-tech builder. I take ideas from energy, engineering and AI and 
 
 **What I've built**
 
-- Co-founded a small technology lab: we investigate ideas, build the products and aim to grow each one into a company.
+- Co-founded EVRLS a technology lab: we investigate ideas, build the products and aim to grow each one into a company.
 - Founded RNDR.ae, a 3D-printing service, from pricing and e-commerce to CAD and production workflows.
 - Co-founded Revz, an online store for car spare parts. 40% of customers came back within the first three months.
 - Work on B2B partnerships at Traveln, which lets travel businesses build trips with AI from their own inventory.
